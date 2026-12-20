@@ -1,4 +1,4 @@
-# Hi, I’m Anshuman Singh
+# Hi, I’m Anshu Singh
 
 I build Python tools that automate routine tasks on Windows. I’m based in Delhi and available to start a hybrid AI automation internship in Delhi NCR.
 
@@ -16,4 +16,4 @@ The first version of the invoice script misread line breaks. After the fix, I re
 
 I use **Playwright** for browser tasks, **pywinauto** for Windows apps and **pandas** and **openpyxl** for spreadsheets.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/anshuman-singh-4a54a2259/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/anshu-singh-4a54a2259/)
